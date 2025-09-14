@@ -1,0 +1,210 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Jasmine Jones - Web Developer</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      background-color: #111;
+      color: #eee;
+    }
+    header {
+      background: linear-gradient(135deg, #1f1f1f, #2a2a2a);
+      text-align: center;
+      padding: 80px 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 42px;
+      color: #f4b400;
+    }
+    header p {
+      margin-top: 15px;
+      font-size: 18px;
+      color: #ccc;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+    .section {
+      margin-bottom: 60px;
+    }
+    .section h2 {
+      font-size: 28px;
+      border-bottom: 2px solid #f4b400;
+      display: inline-block;
+      margin-bottom: 20px;
+      padding-bottom: 5px;
+      color: #f4b400;
+    }
+    .section p {
+      font-size: 16px;
+      line-height: 1.7;
+      color: #ddd;
+    }
+    .skills span {
+      display: inline-block;
+      background: #222;
+      padding: 8px 15px;
+      border-radius: 20px;
+      margin: 5px;
+      color: #f4b400;
+      font-size: 14px;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .service-card {
+      background: #1c1c1c;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    }
+    .service-card h3 {
+      margin-top: 0;
+      color: #f4b400;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .project-card {
+      background: #1c1c1c;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    }
+    .project-card h3 {
+      color: #f4b400;
+      margin-top: 0;
+    }
+    .project-card p {
+      font-size: 14px;
+      color: #ccc;
+    }
+    footer {
+      background: #1f1f1f;
+      text-align: center;
+      padding: 40px 20px;
+      margin-top: 60px;
+      font-size: 14px;
+      color: #999;
+    }
+    footer p {
+      margin: 5px 0;
+    }
+    a {
+      color: #f4b400;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Jasmine Jones</h1>
+    <p>Freelance Web Developer • Designer • Problem Solver</p>
+  </header>
+
+  <div class="container">
+    <div class="section">
+      <h2>About Me</h2>
+      <p>
+        Hi, I’m Jasmine — a freelance web developer with a passion for turning ideas into interactive digital experiences. 
+        Over the past few years, I’ve worked with small businesses, startups, and individuals to create websites that not only look beautiful but also deliver measurable results. 
+        My focus is on combining clean design with seamless functionality, ensuring that every site I build is fast, responsive, and optimized for user engagement.
+      </p>
+      <p>
+        I believe that a website is more than just an online presence — it’s a powerful tool to tell your story, showcase your services, and connect with your audience. 
+        Whether you need a simple landing page, a dynamic portfolio, or a complex e-commerce solution, I approach every project with creativity, precision, and dedication.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Skills</h2>
+      <p>
+        My technical stack includes modern front-end and back-end technologies, as well as design skills that allow me to deliver complete solutions:
+      </p>
+      <div class="skills">
+        <span>HTML5</span>
+        <span>CSS3 / Sass</span>
+        <span>JavaScript / ES6+</span>
+        <span>React & Redux</span>
+        <span>Node.js</span>
+        <span>Express.js</span>
+        <span>REST APIs</span>
+        <span>WordPress</span>
+        <span>UI/UX Design</span>
+        <span>Responsive Design</span>
+        <span>SEO Optimization</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Services</h2>
+      <div class="services">
+        <div class="service-card">
+          <h3>Custom Web Development</h3>
+          <p>
+            I create websites tailored to your goals and brand identity, ensuring they are scalable, secure, and easy to manage. 
+            From coding to deployment, I handle the full development cycle.
+          </p>
+        </div>
+        <div class="service-card">
+          <h3>UI/UX Design</h3>
+          <p>
+            Beautiful websites need to be intuitive. I design user experiences that make navigation simple and enjoyable, with a focus on accessibility and usability.
+          </p>
+        </div>
+        <div class="service-card">
+          <h3>Website Maintenance</h3>
+          <p>
+            Websites need care to stay updated and secure. I offer ongoing support, updates, and optimization so you can focus on running your business while your site performs flawlessly.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="project-card">
+          <h3>Personal Portfolio</h3>
+          <p>
+            A modern portfolio site to showcase my skills and projects, featuring animations, responsive layouts, and performance optimization.
+          </p>
+        </div>
+        <div class="project-card">
+          <h3>Startup E-commerce Platform</h3>
+          <p>
+            Developed a scalable e-commerce solution with product management, secure checkout, and integrations for online payments.
+          </p>
+        </div>
+        <div class="project-card">
+          <h3>Local Business Landing Page</h3>
+          <p>
+            Designed and built a high-converting landing page for a small business, increasing customer leads by over 30%.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>📧 <a href="mailto:jasjones98@outlook.com">jasjones98@outlook.com</a></p>
+    <p>📞 (850) 405-4513</p>
+    <p>📍 406 E Jerger St, Thomasville, GA, 31792</p>
+    <p>© 2025 Jasmine Jones • Web Development Portfolio</p>
+  </footer>
+</body>
+</html>
